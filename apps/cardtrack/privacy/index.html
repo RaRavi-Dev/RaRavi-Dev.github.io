@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CardTrack | RaRavi-Dev</title>
+  <meta name="description" content="Privacy Policy for the CardTrack Android application by RaRavi-Dev." />
+  <link rel="stylesheet" href="../../../assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../">
+        <span class="brand-mark">R</span>
+        <span>RaRavi-Dev</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../../">All Apps</a>
+        <a href="../">CardTrack Details</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../../">All Apps</a> / <a href="../">CardTrack</a> / <span>Privacy Policy</span>
+    </div>
+
+    <article class="content-card" style="margin-top: 12px;">
+      <span class="badge badge-emerald" style="margin-bottom: 10px; display: inline-block;">Effective Date: December 28, 2026</span>
+      <h1 style="margin: 0 0 10px; font-size: clamp(1.6rem, 3vw, 2.1rem);">Privacy Policy for CardTrack</h1>
+      <p style="color: var(--text-muted); margin-top: 0;">
+        This Privacy Policy explains how <strong>CardTrack</strong> (developed by <strong>RaRavi-Dev</strong>) handles information when you use the Android application. CardTrack is designed with a privacy-first, on-device architecture.
+      </p>
+
+      <h2>1. Data Processed Locally on Your Device</h2>
+      <p style="color: var(--text-muted);">
+        All transaction records, card profiles, merchant aliases, category rules, tags, and parsed alert metadata are stored locally on your device in an internal Room (SQLite) database. CardTrack does not operate a developer backend server and does not upload your financial transactions, SMS messages, MMS messages, or email contents to developer servers.
+      </p>
+
+      <h2>2. SMS &amp; MMS Permissions</h2>
+      <p style="color: var(--text-muted);">
+        If you grant SMS and MMS permissions (<code>READ_SMS</code>, <code>RECEIVE_SMS</code>, <code>RECEIVE_MMS</code>), CardTrack uses them exclusively on your device to:
+      </p>
+      <ul class="detail-list">
+        <li>Detect incoming bank or card transaction alerts in real time so transactions can be recorded and notified promptly.</li>
+        <li>Allow you to browse and manually select existing inbox messages to import during onboarding or via manual SMS import.</li>
+        <li>Display the linked original source message inside transaction details for your reference.</li>
+      </ul>
+      <p style="color: var(--text-muted);">
+        Message classification and extraction run locally using CardTrack's built-in pure-Kotlin ML inference engine. You can choose to skip historical SMS import during setup or revoke SMS permissions at any time in Android Settings.
+      </p>
+
+      <h2>3. Optional Gmail IMAP Sync</h2>
+      <p style="color: var(--text-muted);">
+        CardTrack offers an optional feature to link one or more Gmail accounts using IMAP and a Google App Password:
+      </p>
+      <ul class="detail-list">
+        <li><strong>New Emails Only:</strong> When you link an account, CardTrack records the mailbox's current IMAP <code>UIDVALIDITY</code>/<code>UIDNEXT</code> cursor and link timestamp. It does not read or import emails received before linking—only newly arriving emails are checked during foreground or periodic background syncs.</li>
+        <li><strong>Credential Protection:</strong> Your Gmail App Password is encrypted locally using <strong>Android Keystore (<code>AES/GCM/NoPadding</code>)</strong> and stored in private <code>SharedPreferences</code> outside the SQLite database. Credentials are never included in CSV/Excel exports or full database dumps.</li>
+        <li><strong>On-Device Parsing:</strong> Extracted email subjects and plain-text bodies are parsed locally by the same on-device classifier to identify transaction alerts and deduplicate them against SMS/MMS records.</li>
+      </ul>
+
+      <h2>4. Notifications</h2>
+      <p style="color: var(--text-muted);">
+        With your permission (<code>POST_NOTIFICATIONS</code>), CardTrack displays local notifications when new transactions are detected so you can review, edit, or delete entries directly.
+      </p>
+
+      <h2>5. Data Export &amp; User Control</h2>
+      <p style="color: var(--text-muted);">
+        You can export filtered transactions to CSV or Excel (<code>.xlsx</code>), or create a full database dump (CSV ZIP or multi-sheet <code>.xlsx</code>) whenever you choose. Exported files are saved or shared only where you direct them. Deleting a transaction removes it from your active list (while keeping a non-reversible SHA-256 fingerprint where needed to prevent deleted alerts from re-importing). Uninstalling the app removes its local app storage from your device.
+      </p>
+
+      <h2>6. Advertising &amp; Consent (Google AdMob &amp; UMP)</h2>
+      <p style="color: var(--text-muted);">
+        The free experience of CardTrack uses <strong>Google Mobile Ads (AdMob)</strong> and Google's <strong>User Messaging Platform (UMP)</strong> to manage ad consent and display native and interstitial ads. Depending on your region and consent choices, Google AdMob may collect or process device identifiers (such as the Android Advertising ID), IP address, app interaction events, and diagnostic data to serve and measure ads in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+      </p>
+
+      <h2>7. In-App Subscriptions (Google Play Billing)</h2>
+      <p style="color: var(--text-muted);">
+        CardTrack offers an optional monthly Ad-Free subscription processed through <strong>Google Play Billing</strong>. Payment information is handled directly by Google Play and is never seen or stored by CardTrack. While an Ad-Free subscription is active, AdMob initialization, ad preloading, and ad displays are disabled.
+      </p>
+
+      <h2>8. Children's Privacy</h2>
+      <p style="color: var(--text-muted);">
+        CardTrack is not directed at children under 13 (or the applicable age of digital consent in your jurisdiction), and we do not knowingly collect personal information from children.
+      </p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p style="color: var(--text-muted);">
+        This Privacy Policy may be updated from time to time to reflect app updates or regulatory requirements. Any updates will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>10. Contact</h2>
+      <p style="color: var(--text-muted); margin-bottom: 0;">
+        If you have questions about this Privacy Policy or CardTrack, please reach out via GitHub at <a href="https://github.com/RaRavi-Dev" target="_blank" rel="noopener noreferrer">github.com/RaRavi-Dev</a> or email <a href="mailto:raravi.dev@example.com">raravi.dev@example.com</a>.
+      </p>
+
+      <div class="notice-box">
+        <strong>Before publishing to Google Play Console:</strong> Update the contact email above (<code>raravi.dev@example.com</code>) to your real developer support email address, and update the Play Store link on the <a href="../">CardTrack page</a> if your final release <code>applicationId</code> changes from <code>com.example.cardtrack</code>.
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> RaRavi-Dev</span>
+      <span><a href="../">Back to CardTrack</a> &middot; <a href="../../../">All Apps</a></span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

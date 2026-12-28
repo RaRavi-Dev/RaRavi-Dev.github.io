@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RaRavi-Dev — Android Apps</title>
+  <meta name="description" content="Explore Android apps built by RaRavi-Dev and published on Google Play Store." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">R</span>
+        <span>RaRavi-Dev</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#apps">Apps</a>
+        <a href="https://github.com/RaRavi-Dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Android App Developer</span>
+      <h1>Practical, privacy-first apps for Android.</h1>
+      <p class="hero-lead">
+        Hi, I'm <strong>RaRavi-Dev</strong>. I design and build focused Android applications using Kotlin and Jetpack Compose—prioritizing on-device processing, clean interfaces, and everyday usefulness—published on the Google Play Store.
+      </p>
+    </section>
+
+    <section class="search-section" aria-label="Search apps">
+      <form id="app-search-form" class="search-form" role="search">
+        <div class="search-input-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            id="app-search-input"
+            class="search-input"
+            type="search"
+            placeholder="Search apps by name or keyword (e.g. CardTrack, expense, SMS)..."
+            aria-label="Search apps"
+          />
+          <button id="clear-search" class="clear-btn" type="button" aria-label="Clear search">&times;</button>
+        </div>
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
+    </section>
+
+    <section id="apps" aria-labelledby="apps-heading">
+      <div class="section-header">
+        <h2 id="apps-heading">Published Apps</h2>
+        <span id="results-meta" class="results-meta"></span>
+      </div>
+
+      <div id="apps-list" class="apps-list"></div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p>No apps matched your search.</p>
+        <button id="reset-empty-search" class="btn btn-secondary" type="button">Show all apps</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> RaRavi-Dev</span>
+      <span>Built for Google Play Store app showcases &amp; privacy policies</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="assets/js/apps-data.js"></script>
+</body>
+</html>

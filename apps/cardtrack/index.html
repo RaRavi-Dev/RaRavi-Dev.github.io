@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CardTrack — RaRavi-Dev</title>
+  <meta name="description" content="CardTrack is a privacy-first, on-device Android expense and credit/debit card tracker built with Jetpack Compose and Room." />
+  <link rel="stylesheet" href="../../assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">R</span>
+        <span>RaRavi-Dev</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../">All Apps</a>
+        <a href="privacy/">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../">All Apps</a> / <span>CardTrack</span>
+    </div>
+
+    <section class="app-hero">
+      <img
+        class="app-hero-icon"
+        src="../../assets/icons/cardtrack.svg"
+        alt="CardTrack app icon"
+        width="84"
+        height="84"
+      />
+      <div class="app-hero-content">
+        <div class="app-card-top" style="margin-bottom: 8px;">
+          <span class="badge">Finance · Android</span>
+          <span class="badge badge-emerald">On-Device ML</span>
+        </div>
+        <h1>CardTrack</h1>
+        <p class="app-tagline">Track your Card Spends and Transactions easily!</p>
+        <p class="app-summary">
+          <strong>CardTrack</strong> is a privacy-first, on-device Android expense and credit/debit card tracker built with <strong>Jetpack Compose</strong> (Material 3) and <strong>Room</strong>. It combines manual transaction entry with real-time <strong>SMS &amp; MMS</strong> parsing, selection-first inbox importing, and incremental <strong>Gmail IMAP</strong> syncing powered by a <strong>pure-Kotlin ML inference engine</strong> supporting <strong>6 trained classifiers</strong> (no Python or Chaquopy runtime required).
+        </p>
+
+        <div class="action-row">
+          <!-- Replace the Play Store URL below with your final package ID once published -->
+          <a
+            class="btn btn-emerald"
+            href="https://play.google.com/store/apps/details?id=com.example.cardtrack"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Get it on Google Play
+          </a>
+          <a class="btn btn-secondary" href="privacy/">
+            View Privacy Policy
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-card">
+      <h2>Core Features</h2>
+      <div class="feature-grid">
+        <article class="feature-item">
+          <h3>Minimalist Fintech UI</h3>
+          <p>
+            Fintech Cobalt + Emerald Material 3 light &amp; dark themes (<code>CardTrackTheme</code>) with unified launch splash, tabular numerals (<code>tnum</code>) for aligned figures, and a persistent 5-tab bar (<strong>Home</strong>, <strong>Cards</strong>, <strong>Analytics</strong>, <strong>History</strong>, <strong>Settings</strong>).
+          </p>
+        </article>
+
+        <article class="feature-item">
+          <h3>Guided Onboarding</h3>
+          <p>
+            3-step <code>InitialSetupScreen</code> covering app overview, SMS history preference (existing vs. new SMSes only), and runtime permissions (<code>POST_NOTIFICATIONS</code>, <code>READ_SMS</code>, <code>RECEIVE_SMS</code>, <code>RECEIVE_MMS</code>) with Settings fallback guidance.
+          </p>
+        </article>
+
+        <article class="feature-item">
+          <h3>Dashboard &amp; Net Spend Analytics</h3>
+          <p>
+            Live initial SMS backfill progress bar, monthly net spend hero card with foreign-currency pills, and Net Spend rules that exclude <code>CARD_PAYMENT</code> and subtract <code>REFUND</code> amounts. Analytics computes 8 async aggregations with interactive bar, trend, and donut charts.
+          </p>
+        </article>
+
+        <article class="feature-item">
+          <h3>Pure-Kotlin On-Device ML Parsing</h3>
+          <p>
+            Native Kotlin TF-IDF + classifier engine loading gzipped model assets in memory with 6 selectable classifiers (<code>logistic_regression</code>, <code>linear_svm</code>, <code>multinomial_nb</code>, <code>complement_nb</code>, <code>random_forest</code>, <code>sgd_classifier</code>), plus a 27-preset Parser Test Sandbox.
+          </p>
+        </article>
+
+        <article class="feature-item">
+          <h3>Real-Time SMS/MMS &amp; Manual Import</h3>
+          <p>
+            Instant detection via <code>SmsReceiver</code> (with broadcast payload fallback) and <code>MmsReceiver</code> + WorkManager <code>ContentUriTrigger</code>. Selection-first manual import lets you filter and pick messages upfront, backed by SHA-256 deduplication.
+          </p>
+        </article>
+
+        <article class="feature-item">
+          <h3>Multi-Account Gmail Sync (IMAP)</h3>
+          <p>
+            Link multiple Gmail accounts via guided App Password setup. Captures current IMAP <code>UIDVALIDITY</code>/<code>UIDNEXT</code> and link timestamp so only <strong>new incoming emails</strong> are fetched. Credentials stay encrypted locally with Android Keystore (<code>AES/GCM/NoPadding</code>).
+          </p>
+        </article>
+
+        <article class="feature-item">
+          <h3>Cards &amp; Billing Cycle Tracking</h3>
+          <p>
+            Manage card profiles (bank names, nicknames, Credit/Debit, network, parent &amp; add-on card digits, billing cycle start day 1–31, custom HEX color), switch Current/Previous cycles, inspect Unmatched Cards, and re-identify historical transactions.
+          </p>
+        </article>
+
+        <article class="feature-item">
+          <h3>History, Search &amp; Auto-Tagging</h3>
+          <p>
+            6 browsing modes (Weekly, Monthly, Yearly, Cards, Tags, Categories), instant live search, persistent merchant aliases and category rules, optional auto-tagging, and original SMS/Email source inspection in <code>TransactionDetailsScreen</code>.
+          </p>
+        </article>
+
+        <article class="feature-item">
+          <h3>Rich Notifications &amp; Exports</h3>
+          <p>
+            Grouped transaction notifications with direct <strong>Edit</strong> and <strong>Delete</strong> actions and Dashboard back-routing. Export filtered transactions to <strong>CSV</strong> or <strong>Excel (<code>.xlsx</code>)</strong>, or export a full SQLite database dump as CSV ZIP or multi-sheet <code>.xlsx</code>.
+          </p>
+        </article>
+
+        <article class="feature-item">
+          <h3>Ad-Free Monthly Subscription</h3>
+          <p>
+            Supported by AdMob native &amp; interstitial ads with Google UMP consent, plus an optional monthly Ad-Free subscription via Google Play Billing (<code>cardtrack_ad_free_monthly</code>) that disables all ad loading and displays.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-card">
+      <h2>Technical Stack</h2>
+      <div class="tech-grid">
+        <div class="tech-box">
+          <span class="tech-label">UI Framework</span>
+          Jetpack Compose (<code>compose-bom:2026.02.01</code>), Material 3, Edge-to-Edge
+        </div>
+        <div class="tech-box">
+          <span class="tech-label">Local Storage</span>
+          Room <code>2.8.5</code> with KSP (DB v21, sequential migrations <code>1 &rarr; 21</code>)
+        </div>
+        <div class="tech-box">
+          <span class="tech-label">Sync &amp; Security</span>
+          WorkManager <code>2.10.0</code>, JavaMail <code>1.6.7</code>, Android Keystore AES-GCM
+        </div>
+        <div class="tech-box">
+          <span class="tech-label">On-Device ML</span>
+          Pure-Kotlin <code>CardTrackModelEngine</code> + <code>StreamingJsonReader</code> (gzipped assets)
+        </div>
+        <div class="tech-box">
+          <span class="tech-label">Monetization &amp; Billing</span>
+          Google Mobile Ads <code>24.2.0</code>, UMP Consent, Play Billing <code>7.1.1</code>
+        </div>
+        <div class="tech-box">
+          <span class="tech-label">Android SDK</span>
+          <code>minSdk 24</code> &middot; <code>compileSdk 37</code> &middot; <code>targetSdk 37</code> &middot; R8 Shrinking
+        </div>
+      </div>
+    </section>
+
+    <section class="content-card">
+      <h2>Privacy &amp; Play Store Disclosure</h2>
+      <p style="color: var(--text-muted); margin-top: 0;">
+        CardTrack processes SMS, MMS, and optional Gmail transaction alerts directly on your device. Review the full privacy policy used for Google Play Store publishing:
+      </p>
+      <a class="btn btn-primary" href="privacy/">Read CardTrack Privacy Policy</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> RaRavi-Dev</span>
+      <span><a href="../../">Back to All Apps</a> &middot; <a href="privacy/">Privacy Policy</a></span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
