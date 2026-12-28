@@ -11,7 +11,7 @@ window.APPS_CATALOG = [
     name: "CardTrack",
     category: "Finance · Android",
     status: "Android App",
-    icon: "assets/icons/cardtrack.svg",
+    icon: "assets/icons/cardtrack_app_logo.png",
     oneLiner:
       "Privacy-first, on-device expense and credit/debit card tracker with real-time SMS/MMS parsing, optional Gmail IMAP sync, and pure-Kotlin ML categorization.",
     keywords: [
