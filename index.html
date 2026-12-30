@@ -3,79 +3,198 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RaRavi-Dev — Android Apps</title>
-  <meta name="description" content="Explore Android apps built by RaRavi-Dev and published on Google Play Store." />
-  <meta name="google-site-verification" content="X5UMvlFkjITCazKY2Gx-uYlBtRW_XdE6ED1hva-QuWA" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <title>CardTrack by RaRavi-Dev — Privacy-First Card &amp; Expense Tracker</title>
+  <meta name="description" content="Privacy-first Android card expense tracker with on-device SMS &amp; Gmail alert parsing, all world currencies, simultaneous multi-currency and multi-time-zone tracking, and analytics." />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #131b2e;
+      --surface-2: #18233c;
+      --border: #253354;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
+      --emerald: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #172554 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1020px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--emerald);
+      display: inline-block;
+    }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: 0.95rem; }
+    nav a { color: var(--muted); }
+    nav a:hover { color: var(--text); text-decoration: none; }
+    .hero { padding: 52px 0 40px; }
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #6ee7b7;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 720px;
+      margin-bottom: 28px;
+    }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.15s ease;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-hover); text-decoration: none; }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { background: var(--surface-2); text-decoration: none; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    section { margin-top: 44px; }
+    section h2 { font-size: 1.45rem; margin-bottom: 8px; }
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="./">
-        <span class="brand-mark">R</span>
-        <span>RaRavi-Dev</span>
+  <div class="container">
+    <header>
+      <a class="brand" href="/">
+        <span class="dot"></span>
+        <span>RaRavi-Dev · CardTrack</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#apps">Apps</a>
-        <a href="https://github.com/RaRavi-Dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <nav>
+        <a href="/apps/cardtrack/">Features</a>
+        <a href="/apps/cardtrack/privacy/">Privacy Policy</a>
+        <a href="https://github.com/RaRavi-Dev" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:charlieharperuncle@gmail.com">Support</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main class="container">
-    <section class="hero">
-      <span class="eyebrow">Android App Developer</span>
-      <h1>Practical, privacy-first apps for Android.</h1>
-      <p class="hero-lead">
-        Hi, I'm <strong>RaRavi-Dev</strong>. I design and build focused Android applications using Kotlin and Jetpack Compose—prioritizing on-device processing, clean interfaces, and everyday usefulness—published on the Google Play Store.
-      </p>
-    </section>
-
-    <section class="search-section" aria-label="Search apps">
-      <form id="app-search-form" class="search-form" role="search">
-        <div class="search-input-wrap">
-          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-          <input
-            id="app-search-input"
-            class="search-input"
-            type="search"
-            placeholder="Search apps by name or keyword (e.g. CardTrack, expense, SMS)..."
-            aria-label="Search apps"
-          />
-          <button id="clear-search" class="clear-btn" type="button" aria-label="Clear search">&times;</button>
+    <main>
+      <section class="hero">
+        <span class="badge">100% On-Device Financial Processing</span>
+        <h1>Track every card spend across all currencies and time zones.</h1>
+        <p class="lead">
+          <strong>CardTrack</strong> is a privacy-first personal expense and credit/debit card tracker for Android.
+          Combine manual entries with automatic SMS/MMS parsing and optional Gmail IMAP sync—while supporting
+          <strong>all world currencies</strong> and <strong>multiple currencies and time zones simultaneously</strong>.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.raravi.cardtrack" target="_blank" rel="noopener">
+            Get CardTrack on Google Play
+          </a>
+          <a class="btn btn-secondary" href="/apps/cardtrack/">Explore All Features</a>
+          <a class="btn btn-secondary" href="/apps/cardtrack/privacy/">Privacy Policy</a>
         </div>
-        <button class="btn btn-primary" type="submit">Search</button>
-      </form>
-    </section>
+      </section>
 
-    <section id="apps" aria-labelledby="apps-heading">
-      <div class="section-header">
-        <h2 id="apps-heading">Published Apps</h2>
-        <span id="results-meta" class="results-meta"></span>
-      </div>
+      <section>
+        <h2>Why CardTrack</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Smart On-Device SMS &amp; MMS Parsing</h3>
+            <p>Automatically detects purchases, refunds, and credit card bill payments locally on your phone using an embedded pure-Kotlin ML engine—never uploaded to developer servers.</p>
+          </div>
+          <div class="card">
+            <h3>All Currencies &amp; Time Zones Together</h3>
+            <p>Track expenses across all world currencies and multiple currencies and time zones at the same time, with per-currency summaries and optional conversion into your default currency.</p>
+          </div>
+          <div class="card">
+            <h3>Optional Gmail Sync (New Emails Only)</h3>
+            <p>Link one or more Gmail accounts via IMAP with an Android Keystore–encrypted App Password. Only newly arriving emails are checked—old inbox emails are never read.</p>
+          </div>
+          <div class="card">
+            <h3>Cards &amp; Custom Billing Cycles</h3>
+            <p>Set custom cycle start days (1–31), link add-on card digits, switch between Current and Previous billing cycles, and auto-reidentify unmatched transactions.</p>
+          </div>
+          <div class="card">
+            <h3>Net Spend Analytics &amp; Charts</h3>
+            <p>Subtracts refunds and excludes card bill payments from spend totals. Explore monthly bar &amp; trend charts, category donut charts, yearly summaries, and card breakdowns.</p>
+          </div>
+          <div class="card">
+            <h3>Search, Rules, CSV &amp; Excel Export</h3>
+            <p>Browse by Week, Month, Year, Cards, Tags, or Categories. Use live search, merchant aliases, auto-tagging, and export filtered rows or full backups to CSV or Excel (.xlsx).</p>
+          </div>
+        </div>
+      </section>
+    </main>
 
-      <div id="apps-list" class="apps-list"></div>
-
-      <div id="empty-state" class="empty-state" hidden>
-        <p>No apps matched your search.</p>
-        <button id="reset-empty-search" class="btn btn-secondary" type="button">Show all apps</button>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>&copy; <span id="year"></span> RaRavi-Dev</span>
-      <span>Built for Google Play Store app showcases &amp; privacy policies</span>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
-  <script src="assets/js/apps-data.js"></script>
+    <footer>
+      <span>© 2026 RaRavi-Dev · CardTrack (<code>com.raravi.cardtrack</code>)</span>
+      <span>
+        <a href="/apps/cardtrack/privacy/">Privacy Policy</a> ·
+        <a href="mailto:charlieharperuncle@gmail.com">charlieharperuncle@gmail.com</a>
+      </span>
+    </footer>
+  </div>
 </body>
 </html>
