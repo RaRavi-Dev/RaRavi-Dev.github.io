@@ -9,7 +9,7 @@ Personal showcase website for Android apps published by **RaRavi-Dev** on the Go
 - `index.html` — Main page with developer intro, search bar + Search button, and searchable list of apps with icons and one-liners.
 - `assets/js/apps-data.js` — App catalog (`window.APPS_CATALOG`) and search/filter logic.
 - `assets/css/styles.css` — Shared responsive styling with automatic light/dark mode support.
-- `assets/icons/` — App icons (currently `cardtrack.svg`).
+- `assets/icons/` — App icons.
 - `apps/cardtrack/index.html` — CardTrack details page (features, technical stack, Google Play Store link, and Privacy Policy link).
 - `apps/cardtrack/privacy/index.html` — Play Store–ready Privacy Policy page for CardTrack (`https://raravi-dev.github.io/apps/cardtrack/privacy/`).
 
