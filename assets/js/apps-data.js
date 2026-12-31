@@ -13,7 +13,7 @@ window.APPS_CATALOG = [
     status: "Android App",
     icon: "assets/icons/cardtrack_app_logo.png",
     oneLiner:
-      "Privacy-first, on-device expense and credit/debit card tracker with real-time SMS/MMS parsing, optional Gmail IMAP sync, and pure-Kotlin ML categorization.",
+      "Privacy-first, on-device card expense tracker with SMS/MMS & Gmail parsing, pure-Kotlin ML categorization, and simultaneous support for all currencies and time zones.",
     keywords: [
       "expense",
       "card",
@@ -28,7 +28,13 @@ window.APPS_CATALOG = [
       "budget",
       "tracker",
       "kotlin",
-      "ml"
+      "ml",
+      "currency",
+      "currencies",
+      "multi-currency",
+      "timezone",
+      "time zone",
+      "time zones"
     ],
     url: "apps/cardtrack/",
     privacyUrl: "apps/cardtrack/privacy/"
