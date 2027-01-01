@@ -1,8 +1,8 @@
-# Rav-Dev.github.io
+# The-Rav-Dev.github.io
 
-https://rav-dev.github.io/
+https://the-rav-dev.github.io/
 
-Personal showcase website for Android apps published by **Rav-Dev** on the Google Play Store.
+Personal showcase website for Android apps published by **The-Rav-Dev** on the Google Play Store.
 
 ## Structure
 
@@ -11,11 +11,11 @@ Personal showcase website for Android apps published by **Rav-Dev** on the Googl
 - `assets/css/styles.css` — Shared responsive styling with automatic light/dark mode support.
 - `assets/icons/` — App icons.
 - `apps/cardtrack/index.html` — CardTrack details page (features, technical stack, Google Play Store link, and Privacy Policy link).
-- `apps/cardtrack/privacy/index.html` — Play Store–ready Privacy Policy page for CardTrack (`https://rav-dev.github.io/apps/cardtrack/privacy/`).
+- `apps/cardtrack/privacy/index.html` — Play Store–ready Privacy Policy page for CardTrack (`https://the-rav-dev.github.io/apps/cardtrack/privacy/`).
 
 ## Before Publishing
 
-1. Create a public repository named `Rav-Dev.github.io` inside the `Rav-Dev` GitHub organization.
+1. Create a public repository named `The-Rav-Dev.github.io` inside the `The-Rav-Dev` GitHub organization.
 2. In `apps/cardtrack/index.html`, update the Google Play URL (`id=com.example.cardtrack`) if you change your release `applicationId`.
 3. In `apps/cardtrack/privacy/index.html`, replace `raravi.dev@example.com` with your real developer contact email.
 4. Push this directory to the `main` branch and enable **Settings → Pages → Deploy from a branch (`main` / `/ (root)`)**.
